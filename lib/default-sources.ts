@@ -26,6 +26,33 @@ export const defaultSources: Source[] = [
   { id: "defillama", name: "DeFi Llama", url: "https://defillama.com/rss.xml", type: "defi", enabled: true },
 
   { id: "nansen", name: "Nansen Research", url: "https://www.nansen.ai/research/rss.xml", type: "research", enabled: false },
+
+  // People / Blogs
+  // { id: "hasu", name: "Hasu (Uncommon Core)", url: "", type: "blog", enabled: false }, // No reliable public RSS found for uncommoncore.co.
+  // { id: "polynya", name: "Polynya", url: "", type: "blog", enabled: false }, // No reliable public RSS found (Mirror/Substack endpoints not stable).
+  { id: "jon-charbonneau", name: "Jon Charbonneau", url: "https://joncharbonneau.substack.com/feed", type: "blog", enabled: true },
+  // { id: "delphi-digital", name: "Delphi Digital", url: "", type: "research", enabled: false }, // Could not find a working public RSS feed.
+  { id: "messari-research", name: "Messari Research", url: "https://messari.io/rss", type: "research", enabled: true },
+  { id: "the-block-research", name: "The Block", url: "https://www.theblock.co/rss.xml", type: "research", enabled: true },
+
+  // Protocols
+  { id: "lido-blog", name: "Lido Blog", url: "https://blog.lido.fi/rss/", type: "defi", enabled: true },
+  { id: "lido-governance", name: "Lido Governance", url: "https://research.lido.fi/latest.rss", type: "governance", enabled: true },
+  { id: "makerdao-governance", name: "MakerDAO Governance", url: "https://forum.makerdao.com/latest.rss", type: "governance", enabled: true },
+  { id: "curve-governance", name: "Curve Governance", url: "https://gov.curve.finance/latest.rss", type: "governance", enabled: true },
+  // { id: "pendle-blog", name: "Pendle Blog", url: "", type: "defi", enabled: false }, // Could not find a working public RSS feed.
+  { id: "eigenlayer-blog", name: "EigenLayer Blog", url: "https://blog.eigenlayer.xyz/rss/", type: "defi", enabled: true },
+
+  // Data / Analytics
+  { id: "dune-blog", name: "Dune Analytics Blog", url: "https://dune.com/blog/feed", type: "research", enabled: true },
+  // { id: "token-terminal-blog", name: "Token Terminal Blog", url: "", type: "research", enabled: false }, // Could not find a working public RSS feed.
+  // { id: "l2beat-blog", name: "L2Beat", url: "", type: "research", enabled: false }, // Could not find a working public RSS feed.
+  // { id: "defi-safety", name: "DeFi Safety", url: "", type: "research", enabled: false }, // Could not find a working public RSS feed.
+
+  // News
+  { id: "unchained", name: "Unchained", url: "https://www.unchainedcrypto.com/feed", type: "news", enabled: true },
+  { id: "bankless", name: "Bankless", url: "https://www.bankless.com/feed", type: "news", enabled: true },
+  { id: "the-daily-gwei", name: "The Daily Gwei", url: "https://thedailygwei.substack.com/feed", type: "news", enabled: true },
 ];
 
 export const defaultKeywords = [
